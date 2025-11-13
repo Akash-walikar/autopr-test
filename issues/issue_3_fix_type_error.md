@@ -1,0 +1,1 @@
+Fix TypeError caused by adding int + string.
